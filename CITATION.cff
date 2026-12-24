@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this defensive security research software, please cite it."
+type: software
+title: "CyberSec Bug Bounty AI Assistant"
+authors:
+  - family-names: Hurres
+    given-names: Muhammad
+repository-code: "https://github.com/muhammadhurres/CyberSec-BugBounty-AI-Assistant"

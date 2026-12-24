@@ -4,6 +4,12 @@
 
 **Defensive Code LLM Advisor for Bug Bounty Research & Secure Code Remediation**
 
+Notebook-first AI security assistant for vulnerability root-cause analysis, defensive code review, and secure patch suggestions using a Qwen2.5-Coder model pipeline. This project is intended for authorized security research and remediation.
+
+[Open the project notebook in Google Colab](https://colab.research.google.com/github/muhammadhurres/CyberSec-BugBounty-AI-Assistant/blob/main/CyberSec_BugBounty_AI_Assistant.ipynb)
+
+Created and maintained by [Muhammad Hurres](https://github.com/muhammadhurres).
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)  
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](#)  
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c)](#)  
